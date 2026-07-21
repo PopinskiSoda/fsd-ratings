@@ -1,5 +1,5 @@
 import { createBrowserRouter } from "react-router";
-import { CoursePage, HomePage } from "@/pages";
+import { CoursePage, HomePage } from '../../pages'
 import { Layout } from "../layout/Layout";
 
 export const router = createBrowserRouter([
